@@ -1,0 +1,25 @@
+# Environment and secrets
+.env
+*.json
+
+# Python
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Editors / OS
+.DS_Store
+*.swp
+*.swo
+*.idea/
+
+# Virtual envs
+venv/
+.venv/
+
+# Cache / temp
+*.log
+*.tmp
+*.bak
+schedule_cache_*/
